@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9f6bff"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+    <radialGradient id="hl" cx=".28" cy=".18" r=".7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="mw" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <circle cx="239.75" cy="256" r="21" fill="#000"/><circle cx="361" cy="256" r="21" fill="#000"/>
+    </mask>
+    <mask id="mm" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <circle cx="151" cy="256" r="31" fill="#000"/><circle cx="272.25" cy="256" r="31" fill="#000"/>
+    </mask>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#hl)"/>
+  <g transform="translate(256 262.0) scale(1.0) translate(-256 -256)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="116,170 186,342 256,230 326,342 396,170" stroke="#2e1065" stroke-opacity=".35" stroke-width="38" transform="translate(0 10)" filter="url(#sh)"/>
+    <g mask="url(#mm)"><polyline points="116,342 186,170 256,282 326,170 396,342" stroke="#e4d9ff" stroke-width="20"/></g>
+    <g mask="url(#mw)"><polyline points="116,170 186,342 256,230 326,342 396,170" stroke="#ffffff" stroke-width="40"/></g>
+  </g>
+</svg>
