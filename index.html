@@ -3,7 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Weave</title>
+  <title>Weaves</title>
+  <meta name="theme-color" content="#6d28d9">
+  <meta name="description" content="Weaves — pemutar musik personal dengan lirik sinkron dan playlist favoritmu.">
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Weaves" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,11 +27,11 @@
   <div class="welcome" id="welcomeScreen">
     <div class="welcome__content">
       <div class="welcome__logo">
-        <div class="welcome__dot"><span></span></div>
-        <div class="welcome__title">Weave</div>
+        <img src="logo.svg" alt="" width="56" height="56" style="border-radius:16px;display:block;box-shadow:0 12px 40px rgba(124,58,237,.45)" />
+        <div class="welcome__title">Weaves</div>
       </div>
       <p class="welcome__desc">
-        Selamat datang di <strong>Weave Music</strong> — pemutar musik personal dengan tampilan modern 
+        Selamat datang di <strong>Weaves Music</strong> — pemutar musik personal dengan tampilan modern 
         nikmati koleksi playlist favoritmu dengan pengalaman mendengarkan yang lebih imersif.
       </p>
       <div class="welcome__features">
@@ -45,9 +56,9 @@
     <aside class="sidebar" id="sidebar" aria-label="Sidebar">
       <div class="sidebar__top">
         <div class="brand">
-          <div class="brand__dot" aria-hidden="true"><span></span></div>
+          <img src="logo.svg" alt="" width="38" height="38" aria-hidden="true" style="border-radius:11px;display:block;flex:none" />
           <div class="brand__text">
-            <div class="brand__title">Weave</div>
+            <div class="brand__title">Weaves</div>
             <div class="brand__sub">Music</div>
           </div>
         </div>
@@ -70,7 +81,7 @@
 
       <div class="sidebar__footer">
         <button class="pill pill--ghost" id="collapseSidebar" type="button">Hide</button>
-        <span style="margin-left:12px;opacity:0.7;font-size:0.98em;vertical-align:middle;">Weave 2026</span>
+        <span style="margin-left:12px;opacity:0.7;font-size:0.98em;vertical-align:middle;">Weaves 2026</span>
       </div>
     </aside>
 
@@ -288,5 +299,12 @@
   </div>
 
   <script src="app.js?v=5"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>
