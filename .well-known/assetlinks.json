@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.vercel.weaves_five.twa",
+    "sha256_cert_fingerprints": ["30:92:14:56:22:22:51:F9:76:66:CD:66:29:64:8D:15:80:3E:37:0E:A8:C9:25:83:6E:16:91:E1:5C:1F:FE:35"]
+  }
+}]
